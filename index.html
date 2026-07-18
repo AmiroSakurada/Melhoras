@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <title>Nós Dois 💕</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Caveat:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div id="app">
+        <!-- TELA INICIAL -->
+        <div id="startScreen" class="overlay">
+            <div class="photoBackdrop"></div>
+            <div class="stars"></div>
+            <div class="polaroid">
+                <div class="polaroid-photo"></div>
+            </div>
+            <h1 class="title">nós dois <span class="heartbeat">💕</span></h1>
+            <p class="subtitle">chegue pertinho dela pra ganhar um beijo</p>
+            <button id="startBtn" class="pixel-btn">▶ jogar</button>
+            <p class="hint">setas, arraste o dedo, ou os botões ↓</p>
+        </div>
+        <!-- HUD / TOPO -->
+        <div id="hud" class="hidden">
+            <button id="muteBtn" class="icon-btn" aria-label="som">🔊</button>
+            <div id="instruction">chegue pertinho dela... 🥺</div>
+        </div>
+        <!-- ÁREA DO JOGO -->
+        <div id="gameWrap" class="hidden">
+            <canvas id="game" width="320" height="180"></canvas>
+            <!-- controles mobile -->
+            <div id="touchControls">
+                <button id="leftBtn" class="ctrl-btn" aria-label="esquerda">◀</button>
+                <button id="rightBtn" class="ctrl-btn" aria-label="direita">▶</button>
+            </div>
+        </div>
+        <!-- TELA FINAL / FOTO -->
+        <div id="endScreen" class="endPanel hidden">
+            <p class="message">
+                Te amo, meu amor. 💞<br>
+                Que a sua recuperação seja tão suave quanto esse abraço,<br>
+                e que logo a gente esteja de novo pertinho assim,<br>
+                se beijando e rindo à toa como nessas fotos.<br>
+                Melhora rápido, meu bem — eu tô na torcida, todo dia. 🌙✨
+            </p>
+            <div class="end-buttons">
+                <button id="photoBtn" class="pixel-btn small">📸 tirar foto</button>
+                <button id="replayBtn" class="pixel-btn small ghost">🔁 jogar de novo</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
